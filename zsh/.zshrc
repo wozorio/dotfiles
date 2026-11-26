@@ -29,8 +29,6 @@ bubble() {
     local workspace_folder="$HOME/repos"
     local config="$workspace_folder/.devcontainer/bubble/devcontainer.json"
 
-    podman machine start
-
     devcontainer up --docker-path podman \
         --workspace-folder $workspace_folder \
         --config $config
