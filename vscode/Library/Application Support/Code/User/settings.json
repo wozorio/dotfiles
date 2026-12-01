@@ -15,9 +15,6 @@
     // Custom
     "https://raw.githubusercontent.com/catppuccin/vscode/": true,
   },
-
-  // Look & feel
-  "workbench.colorTheme": "Catppuccin Mocha",
   "workbench.iconTheme": "catppuccin-perfect-mocha",
   "editor.minimap.enabled": false,
   "editor.fontFamily": "Menlo, Monaco, 'Courier New', monospace",
@@ -48,4 +45,5 @@
   "github.copilot.advanced": {
     "authProvider": "github-enterprise",
   },
+  "workbench.colorTheme": "Catppuccin Macchiato",
 }

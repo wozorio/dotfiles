@@ -1,3 +1,6 @@
-theme = "Subliminal"
+theme = "Catppuccin Mocha"
 font-family = "Andale Mono"
 font-size = 20
+
+# Slowdown mouse scrolling
+mouse-scroll-multiplier = 0.95
