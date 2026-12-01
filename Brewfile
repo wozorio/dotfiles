@@ -1,23 +1,11 @@
-tap "azure/kubelogin", "https://github.com/Azure/homebrew-kubelogin"
-tap "hashicorp/tap"
 brew "node"
 brew "devcontainer"
 brew "fzf"
-brew "helm"
 brew "htop"
-brew "kubectx"
-brew "kubernetes-cli"
 brew "podman"
-brew "pulumi"
-brew "sops"
 brew "stow"
 brew "tmux"
 brew "trivy"
-brew "uv"
-brew "azure/kubelogin/kubelogin", trusted: true
-brew "hashicorp/tap/packer", trusted: true
-brew "hashicorp/tap/terraform", trusted: true
-cask "azure-cli"
 cask "betterdisplay"
 cask "font-jetbrains-mono-nerd-font"
 cask "ghostty"
