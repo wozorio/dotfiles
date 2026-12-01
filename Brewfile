@@ -19,6 +19,7 @@ brew "hashicorp/tap/packer", trusted: true
 brew "hashicorp/tap/terraform", trusted: true
 cask "azure-cli"
 cask "betterdisplay"
+cask "font-jetbrains-mono-nerd-font"
 cask "ghostty"
 cask "google-chrome"
 cask "obsidian"
