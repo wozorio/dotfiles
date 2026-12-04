@@ -29,10 +29,13 @@ bubble() {
     local workspace_folder="$HOME/repos"
     local config="$workspace_folder/.devcontainer/bubble/devcontainer.json"
 
-    devcontainer up --docker-path podman \
+    devcontainer up \
+        --docker-path podman \
         --workspace-folder $workspace_folder \
         --config $config
-    devcontainer exec --docker-path podman \
+
+    devcontainer exec \
+        --docker-path podman \
         --workspace-folder $workspace_folder \
         --config $config \
         zsh
