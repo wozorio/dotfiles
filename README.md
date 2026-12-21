@@ -28,3 +28,5 @@ brew bundle install
 # Update Brewfile from installed packages
 brew bundle dump --no-describe --force
 ```
+
+> **Note:** Podman is intentionally not installed via Homebrew. Red Hat does not recommend installing Podman through Homebrew, so it is managed by its native installer instead.
