@@ -2,6 +2,7 @@ brew "node"
 brew "devcontainer"
 brew "fzf"
 brew "htop"
+brew "ollama", restart_service: :changed
 brew "stow"
 brew "tmux"
 brew "trivy"
